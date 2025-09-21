@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/favicon_io/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/favicon_io/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="assets/favicon_io/android-chrome-192x192.png"
+    />
+    <link rel="manifest" href="assets/favicon_io/site.webmanifest" />
+    <link rel="shortcut icon" href="assets/favicon_io/favicon.ico" />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Nail Radiance</title>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__header">
+        <div class="nav__logo">
+          <a href="#">
+            <img src="assets/logo-light.svg" alt="Logo" class="logo__desktop" />
+            <img src="assets/logo-dark.svg" alt="Logo" class="logo__mobile" />
+          </a>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#price">PRICE LIST</a></li>
+        <li><a href="#gallery">GALLERY</a></li>
+        <li><a href="#testimonial">TESTIMONIALS</a></li>
+        <li class="contact__mobile"><a href="#contact">CONTACT US</a></li>
+      </ul>
+      <div class="nav__btn">
+        <a href="#contact">CONTACT US</a>
+      </div>
+    </nav>
+
+    <header class="section__container header__container" id="home">
+      <div class="header__image">
+        <img src="assets/header.png" alt="header" />
+      </div>
+      <div class="header__content">
+        <h1>Nail Art That <span>Speaks </span>Your Style</h1>
+        <p class="section__description">
+          From simple manicures to detailed nail art, we bring your ideas to
+          life while keeping your nails healthy, beautiful, and long-lasting.
+        </p>
+        <div class="header__btns">
+          <a href="booking-page.html" class="btn">Book Now</a>
+          <a href="#gallery">
+            View Gallery
+            <span><i class="ri-arrow-right-up-line"></i></span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section class="section__container about__container" id="about">
+      <div class="about__content">
+        <h2 class="section__header">
+          Why Book Your Next Appointment With <span>Us?</span>
+        </h2>
+        <p class="section__description">
+          At Nail Radiance, every appointment is more than just getting your
+          nails done. It’s a personal experience. We take pride in offering
+          clean, professional, and detail-oriented work that not only enhances
+          your nails but also reflects your unique style. With a focus on
+          creativity, hygiene, and long-lasting results, We make sure each
+          client feels relaxed, confident, and cared for. Your nails deserve
+          artistry and attention, and that’s exactly what you’ll find here.
+        </p>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__card">
+          <div class="about__image">
+            <img src="assets/about.jpg" alt="Photo" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container price__container" id="price">
+      <div class="price__content">
+        <h2 class="section__header">Beauty at Every <span>Price</span></h2>
+        <p class="section__description">
+          Luxury nails don’t have to come at a high cost. Get stunning, lasting
+          results that match your style and your budget.
+        </p>
+      </div>
+
+      <div class="price__list">
+        <div class="price__column">
+          <h3 class="price__category">Full Sets & Overlays</h3>
+          <div class="price__item">
+            <span class="price__service">Acrylic Full Set</span>
+            <span class="price__amount">$40</span>
+          </div>
+          <div class="price__item">
+            <span class="price__service">Gel Full Set</span>
+            <span class="price__amount">$30</span>
+          </div>
+          <div class="price__item">
+            <span class="price__service">Gel Overlay</span>
+            <span class="price__amount">$20</span>
+          </div>
+          <div class="price__item">
+            <span class="price__service">Shellac</span>
+            <span class="price__amount">$25</span>
+          </div>
+        </div>
+
+        <div class="price__column">
+          <h3 class="price__category">Fills</h3>
+          <div class="price__item">
+            <span class="price__service">Acrylic Fill</span>
+            <span class="price__amount">$15</span>
+          </div>
+          <div class="price__item">
+            <span class="price__service">Gel Fill</span>
+            <span class="price__amount">$25</span>
+          </div>
+        </div>
+
+        <div class="price__column">
+          <h3 class="price__category">Removals</h3>
+          <div class="price__item">
+            <span class="price__service">Acrylic Removals</span>
+            <span class="price__amount">$25</span>
+          </div>
+          <div class="price__item">
+            <span class="price__service">Gel Removal</span>
+            <span class="price__amount">$15</span>
+          </div>
+          <div class="price__item">
+            <span class="price__service">Shellac Removal</span>
+            <span class="price__amount">$20</span>
+          </div>
+        </div>
+
+        <div class="price__column">
+          <h3 class="price__category">Extras</h3>
+          <div class="price__item">
+            <span class="price__service">Nail Art (per finger)</span>
+            <span class="price__amount">$5</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery__container" id="gallery">
+      <div class="gallery__content">
+        <h2 class="section__header">Shine Through Every <span>Style</span></h2>
+        <p class="section__description">
+          From classic manicures to bold, detailed designs, each set reflects
+          our passion for beauty and our eye for perfection. Every look is
+          carefully crafted to showcase your unique personality and style.
+        </p>
+      </div>
+      <div class="gallery__image__wrapper">
+        <div class="gallery__image">
+          <img src="assets/gallery1.png" alt="gallery" />
+          <img src="assets/gallery2.png" alt="gallery" />
+          <img src="assets/gallery3.png" alt="gallery" />
+          <img src="assets/gallery4.png" alt="gallery" />
+          <img src="assets/gallery5.png" alt="gallery" />
+          <img src="assets/gallery6.png" alt="gallery" />
+          <img src="assets/gallery1.png" alt="gallery" />
+          <img src="assets/gallery2.png" alt="gallery" />
+          <img src="assets/gallery3.png" alt="gallery" />
+          <img src="assets/gallery4.png" alt="gallery" />
+          <img src="assets/gallery5.png" alt="gallery" />
+          <img src="assets/gallery6.png" alt="gallery" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container testimonial__container" id="testimonial">
+      <h2 class="section__header">
+        Real Experiences Shared By <span>Our Lovely Clients</span>
+      </h2>
+      <!-- Slider main container -->
+      <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+          <!-- Slides -->
+          <div class="swiper-slide">
+            <div class="testimonial__card">
+              <div class="testimonial__ratings">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <p>
+                Gurleen did an amazing job. Despite my indecisiveness, she
+                remained patient and assisted me throughout my appointment. She
+                was kind, detail-oriented, and gave me exactly what I was
+                looking for. Very happy!
+              </p>
+              <div class="testimonial__details">
+                <img src="assets/client.png" alt="review" />
+                <div>
+                  <h4>Diandra Clarabel</h4>
+                  <h5>Client</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial__card">
+              <div class="testimonial__ratings">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <p>
+                I got my nail extensions done last week and it was really
+                amazing. The attention to detail was impressive, and I am
+                thrilled with the results. I highly recommend her.
+              </p>
+              <div class="testimonial__details">
+                <img src="assets/client.png" alt="review" />
+                <div>
+                  <h4>Amrat Saini</h4>
+                  <h5>Client</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial__card">
+              <div class="testimonial__ratings">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <p>
+                My sister recently got her pedicure and manicure done by
+                Gurleen. Her work is 10/10, her nail extensions are amazing, and
+                she is so friendly and polite. She makes the environment very
+                comfortable and enjoyable.
+              </p>
+              <div class="testimonial__details">
+                <img src="assets/client.png" alt="review" />
+                <div>
+                  <h4>Jora Singh Classic Sardar</h4>
+                  <h5>Client</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial__card">
+              <div class="testimonial__ratings">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <p>
+                I had a fantastic experience with Nail Radiance. She was
+                friendly, professional, and highly skilled. The nail extensions
+                look natural and beautiful. I highly recommend her.
+              </p>
+              <div class="testimonial__details">
+                <img src="assets/client.png" alt="review" />
+                <div>
+                  <h4>Kiranjot Kaur</h4>
+                  <h5>Client</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial__card">
+              <div class="testimonial__ratings">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+              </div>
+              <p>
+                I did my nail extensions two months ago. She is kind in nature
+                and does excellent professional work. Her work is neat, clean,
+                and she uses good technique.
+              </p>
+              <div class="testimonial__details">
+                <img src="assets/client.png" alt="review" />
+                <div>
+                  <h4>Navneet Kaur</h4>
+                  <h5>Client</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container contact__container" id="contact">
+      <h2 class="section__header">
+        Get in Touch with <span>Nail Radiance</span>
+      </h2>
+      <p class="section__description">
+        We’d love to help you choose the perfect nail service or design. Reach
+        out to us and let’s make your nails shine!
+      </p>
+      <form action="/">
+        <input type="text" placeholder="Name" />
+        <input type="text" placeholder="Email" />
+        <textarea placeholder="Message"></textarea>
+        <button class="btn">Submit Message</button>
+      </form>
+    </section>
+
+    <footer class="section__container footer__container">
+      <p>Copyright © 2025 Nail Radiance. All Rights Reserved.</p>
+      <ul class="footer__socials">
+        <li>
+          <a href="https://www.instagram.com/nailradiance_/"
+            ><i class="ri-instagram-fill"></i
+          ></a>
+        </li>
+        <li>
+          <a href="https://www.tiktok.com/@nailsbygeet_"
+            ><i class="ri-tiktok-fill"></i
+          ></a>
+        </li>
+        <li>
+          <a href="sms:17059916444"><i class="ri-phone-fill"></i></a>
+        </li>
+        <li>
+          <a href="mailto:Kaurgurleen350@gmail.com"
+            ><i class="ri-mail-fill"></i
+          ></a>
+        </li>
+      </ul>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
